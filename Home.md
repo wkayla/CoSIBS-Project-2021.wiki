@@ -3,7 +3,8 @@ Welcome to the CoSIBS-Project-2021 wiki!
 
 We will use the wiki as a discussion board of sorts. Please feel free to add questions and collaborate on statistical questions here.
 
-Email Communication from KW to All:
+**July 7, 2021 Email Communication from KW to All:**
+
 In order to help move things along I have created the analytic dataset for you. The code for this can be found on github. Please let me know if you have any questions on any of the techniques that I used to do this.
 
 Once the analytic dataset has been created (see script). We will need to find which cases and controls have both an enrollment and a discharge timepoint. The dataset will need to be filtered to only these observations, this can be thought of as a complete case analysis.
